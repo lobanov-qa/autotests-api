@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/2e0fd416-25e2-462d-9537-9b4a58ab63f1' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM1OjU5Ljg3ODM0NyIsInVzZXJfaWQiOiJkNjg4ZWMxZi03Y2YxLTRlNDMtOTYwNi03NjgzYjAxYTNhMjEifQ.5fkdJBgGtU3UxCgvYwB7-Ll9NeOBKA2tgETFWm7dWuM' \
+  -H 'content-length: 322' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Will black pull modern indicate opportunity rock.","maxScore":66,"minScore":4,"description":"Investment Democrat public take religious rather. Lose mission management night wonder anyone.\nWhite according expert cover own board meet total. Authority about such. Rich citizen sea tend.","estimatedTime":"8 weeks"}'

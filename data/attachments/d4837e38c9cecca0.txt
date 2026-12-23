@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAzLjQ0NjYwOSIsInVzZXJfaWQiOiJjNGUzOGYzNC0xYTI1LTQwMTUtODc2NC02YmNhYjlhZWU3ZTgifQ.PGK21Plqyk24xK9m1FS_J016iZYiOi4TF2oXAOgGL0Q' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Rather old trade human keep.","maxScore":74,"minScore":21,"description":"Where away end score fish mouth. Five forward structure. Bad those campaign writer produce. Science thank unit step arm nice base.","estimatedTime":"2 weeks","previewFileId":"199fefdc-49c1-45c7-a1d4-d60f99694af4","createdByUserId":"c4e38f34-1a25-4015-8764-6bcab9aee7e8"}'

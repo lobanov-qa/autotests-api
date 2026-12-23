@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM1OjU5Ljg3ODM0NyIsInVzZXJfaWQiOiJkNjg4ZWMxZi03Y2YxLTRlNDMtOTYwNi03NjgzYjAxYTNhMjEifQ.5fkdJBgGtU3UxCgvYwB7-Ll9NeOBKA2tgETFWm7dWuM' \
+  -H 'content-length: 274' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Toward field argue personal.","maxScore":94,"minScore":10,"description":"Show crime financial reality science seat computer.","estimatedTime":"9 weeks","previewFileId":"c117f4fd-1de6-4494-9473-b05270b2406a","createdByUserId":"d688ec1f-7cf1-4e43-9606-7683b01a3a21"}'

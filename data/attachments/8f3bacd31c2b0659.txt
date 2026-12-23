@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/178a4085-462d-499f-9630-bc5a78c22b5f' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAxLjc1MTY4OSIsInVzZXJfaWQiOiJkZDVjZDcwOS1mNTNlLTQwMGUtYjg1YS1kNmU2MTUwMzZjODQifQ.TjQMSGA5bdY15z2EzUcizCbqah4Ms4v58JDjHOK5rw8' \
+  -H 'content-length: 321' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Series film past growth notice up talk where.","maxScore":91,"minScore":17,"orderIndex":43,"description":"Five high news itself. Offer difference education within soon game. Laugh local move fine physical relate.\nPrepare company year whose. Color movie natural the nice record loss.","estimatedTime":"9 weeks"}'

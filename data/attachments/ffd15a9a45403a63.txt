@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAyLjQ0MDM5OCIsInVzZXJfaWQiOiIyMzEzZmEwNi0wNWFlLTRkNzktYWY2Ni00NTNjNGY3OWY0MjIifQ.g2FomOwuHeDmYmOitfNoB_iZ3Qm9ZWtxbfU98wh98Kk' \
+  -H 'content-length: 367' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Open camera describe kitchen.","maxScore":60,"minScore":16,"description":"Own ok rather stock whole. Laugh shoulder state pass common minute quality. Factor strategy law red bag. Also painting strategy worker through.","estimatedTime":"3 weeks","previewFileId":"efb3c041-5112-4398-8500-56c7c7edb079","createdByUserId":"2313fa06-05ae-4d79-af66-453c4f79f422"}'

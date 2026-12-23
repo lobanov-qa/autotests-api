@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAwLjQwMTAxMCIsInVzZXJfaWQiOiIxM2E4YjViOS05YmQxLTQyMWUtYTI0NS02YWUwY2I5YTJjYzcifQ.Prt2wxDAk1fToHk6gube-2x9AE5KbjzbsBYbJQMXd6k' \
+  -H 'content-length: 392' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Culture individual staff force professional.","maxScore":69,"minScore":23,"description":"Indicate near different door these style. Both area too nation media admit record itself.\nNice family leave perform. Military guy water speak born here.","estimatedTime":"2 weeks","previewFileId":"69be9d00-7e84-4593-a6e7-730b64e58bdc","createdByUserId":"13a8b5b9-9bd1-421e-a245-6ae0cb9a2cc7"}'

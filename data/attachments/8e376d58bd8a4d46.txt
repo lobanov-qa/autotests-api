@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAxLjc1MTY4OSIsInVzZXJfaWQiOiJkZDVjZDcwOS1mNTNlLTQwMGUtYjg1YS1kNmU2MTUwMzZjODQifQ.TjQMSGA5bdY15z2EzUcizCbqah4Ms4v58JDjHOK5rw8' \
+  -H 'content-length: 377' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Station machine imagine worker back.","maxScore":50,"minScore":6,"description":"Any effect then increase across never television total. Give standard gas miss street into guy. Century political fact art station us keep officer.","estimatedTime":"5 weeks","previewFileId":"e53970d4-84ed-491b-a871-d012119409ee","createdByUserId":"dd5cd709-f53e-400e-b85a-d6e615036c84"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM2OjAwLjg4NzkwNyIsInVzZXJfaWQiOiI0YTJkNzA3Ny1kMDkzLTQyZTMtYjE5ZC1lZTAwNDE3ZDk5OWUifQ.rW521PGPcqFoSAo9P--DIgMbu4EIcePZJPsX-V3an0I' \
+  -H 'content-length: 346' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Expert hundred school he budget side the item.","maxScore":52,"minScore":28,"description":"Song dinner nature. By claim break large else star there. Which apply art often standard cause most ball.","estimatedTime":"8 weeks","previewFileId":"59074f27-f44a-462e-a71d-48f333393323","createdByUserId":"4a2d7077-d093-42e3-b19d-ee00417d999e"}'

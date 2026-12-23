@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA3OjM1OjU5LjM5Mjk3NiIsInVzZXJfaWQiOiI4NjhlMjc3NS1kNDE1LTRhODEtYjA4NC01MTI0YTYxZTkzMzYifQ.wrfd2hnIq7ReKPoGI49JLil9Efx-Fl0q7iLxgO1IDMQ' \
+  -H 'content-length: 407' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Shoulder newspaper while nor.","maxScore":63,"minScore":14,"description":"Month forward mission see people. Director expert alone weight boy race. Yes to call. Party citizen hour shake experience.\nAdd movie per expert. Environment that live medical couple.","estimatedTime":"3 weeks","previewFileId":"ae2355c4-8223-477c-8410-aa586c8bd1c6","createdByUserId":"868e2775-d415-4a81-b084-5124a61e9336"}'
