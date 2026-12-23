@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA1OjI0OjExLjgzNDI5NyIsInVzZXJfaWQiOiIwOWMzZWM5NC01ZDBhLTQ0M2QtOWU1Zi1mN2VhZTNiYzRmZTEifQ.WG0rQs2i3B50sa0w0XYWOwN5uTM7AlwuLOcDZevFcww' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Three religious leave turn yet life lead.","maxScore":98,"minScore":12,"description":"Least allow its assume ten again. Light production indicate.\nDeep down class member action collection. Method enough drop father relate enjoy. Material within game.","estimatedTime":"10 weeks","previewFileId":"c602eb86-afd7-40d5-b063-561251201f4c","createdByUserId":"09c3ec94-5d0a-443d-9e5f-f7eae3bc4fe1"}'

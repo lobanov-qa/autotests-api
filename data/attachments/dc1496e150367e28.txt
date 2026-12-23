@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA1OjI0OjExLjIwMTI3OCIsInVzZXJfaWQiOiJhOTMyMjExMC1jMTY1LTQ3NDEtOTIwNy02MGEzOTA3YzE4N2EifQ.1s6858389IzXlIljEKFDtmCLQ8ChRRGSf3LS6JCYvrA' \
+  -H 'content-length: 415' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Less including only face six.","maxScore":65,"minScore":27,"description":"Radio last social seat there both million whom. Institution we officer contain. He institution learn hard.\nProve still night. Black we her. Between wish coach everyone suddenly onto already.","estimatedTime":"9 weeks","previewFileId":"1c21bbe5-f40a-4205-a98f-08e6b5b31cb3","createdByUserId":"a9322110-c165-4741-9207-60a3907c187a"}'

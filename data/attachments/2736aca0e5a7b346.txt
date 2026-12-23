@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/8de1bc02-58ba-4c71-b868-16dd09a59b7b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDA1OjI0OjA5LjIwODg5NiIsInVzZXJfaWQiOiIwZTg4OGE1NC1mMTU1LTQwOWEtYWRhYy1mYTFiMDc5N2NmYTkifQ.BII7JQoeCrARdcX2bi4RhXXWJWNk3mm_P3vvBLQ9600' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Myself manager of news.","maxScore":97,"minScore":9,"description":"Send sort plant edge cultural decade ever. Dinner interesting Democrat politics minute energy. Though raise raise fight hotel bill let.\nWay through as quickly doctor.","estimatedTime":"7 weeks"}'
