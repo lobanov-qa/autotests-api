@@ -21,8 +21,7 @@ class ExercisesClient(APIClient):
         """
         Метод получения списка заданий для определенного курса.
 
-        :param query: Словарь с courseId.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param query: Схема параметров с courseId.
         """
         return self.get(APIRoutes.EXERCISES, params=query.model_dump(by_alias=True))
 
@@ -33,7 +32,6 @@ class ExercisesClient(APIClient):
         Метод получения информации о задании по exercise_id.
 
         :param exercise_id: Идентификатор задания.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.get(f"{APIRoutes.EXERCISES}/{exercise_id}")
 
@@ -43,8 +41,7 @@ class ExercisesClient(APIClient):
         """
         Метод создания задания.
 
-        :param request: Словарь с title, courseId, maxScore, minScore, orderIndex, description, estimatedTime
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с title, courseId, maxScore, minScore, orderIndex, description, estimatedTime
         """
         return self.post(APIRoutes.EXERCISES, json=request.model_dump(by_alias=True))
 
@@ -55,8 +52,7 @@ class ExercisesClient(APIClient):
         Метод обновления данных задания.
 
         :param exercise_id: Идентификатор задания.
-        :param request: Словарь с title, maxScore, minScore, orderIndex, description, estimatedTime
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с title, maxScore, minScore, orderIndex, description, estimatedTime
         """
         return self.patch(f"{APIRoutes.EXERCISES}/{exercise_id}", json=request.model_dump(by_alias=True))
 
@@ -67,7 +63,6 @@ class ExercisesClient(APIClient):
         Метод удаления задания.
 
         :param exercise_id: Идентификатор задания.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.delete(f"{APIRoutes.EXERCISES}/{exercise_id}")
 

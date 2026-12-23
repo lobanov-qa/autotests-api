@@ -19,7 +19,6 @@ class PrivateUsersClient(APIClient):
         """
         Метод получения текущего пользователя.
 
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.get(f"{APIRoutes.USERS}/me")
 
@@ -30,7 +29,6 @@ class PrivateUsersClient(APIClient):
         Метод получения пользователя по идентификатору.
 
         :param user_id: Идентификатор пользователя.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.get(f"{APIRoutes.USERS}/{user_id}")
 
@@ -41,8 +39,7 @@ class PrivateUsersClient(APIClient):
         Метод обновления пользователя по идентификатору.
 
         :param user_id: Идентификатор пользователя.
-        :param request: Словарь с email, lastName, firstName, middleName.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с email, lastName, firstName, middleName.
         """
         return self.patch(f"{APIRoutes.USERS}/{user_id}", json=request.model_dump(by_alias=True))
 
@@ -53,7 +50,6 @@ class PrivateUsersClient(APIClient):
         Метод удаления пользователя по идентификатору.
 
         :param user_id: Идентификатор пользователя.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.delete(f"{APIRoutes.USERS}/{user_id}")
 

@@ -20,8 +20,7 @@ class AuthenticationClient(APIClient):
         """
         Метод выполняет аутентификацию пользователя.
 
-        :param request: Словарь с email и password.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с email и password.
         """
         return self.post(f"{APIRoutes.AUTHENTICATION}/login", json=request.model_dump(by_alias=True))
 
@@ -31,8 +30,7 @@ class AuthenticationClient(APIClient):
         """
         Метод обновляет токен авторизации.
 
-        :param request: Словарь с refreshToken.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с refreshToken.
         """
         return self.post(f"{APIRoutes.AUTHENTICATION}/refresh", json=request.model_dump(by_alias=True))
 

@@ -19,8 +19,7 @@ class PublicUsersClient(APIClient):
         """
         Метод создает нового пользователя.
 
-        :param request: Словарь с данными пользователя (email, password, lastName, firstName, middleName).
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с данными пользователя (email, password, lastName, firstName, middleName).
         """
         return self.post(APIRoutes.USERS, json=request.model_dump(by_alias=True))
 

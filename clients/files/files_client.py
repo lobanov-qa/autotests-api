@@ -20,7 +20,6 @@ class FilesClient(APIClient):
         Метод получения файла.
 
         :param file_id: Идентификатор файла.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.get(f"{APIRoutes.FILES}/{file_id}")
 
@@ -30,8 +29,7 @@ class FilesClient(APIClient):
         """
         Метод создания файла.
 
-        :param request: Словарь с filename, directory, upload_file.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с filename, directory, upload_file.
         """
         return self.post(
             APIRoutes.FILES,
@@ -46,7 +44,6 @@ class FilesClient(APIClient):
         Метод удаления файла.
 
         :param file_id: Идентификатор файла.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.delete(f"{APIRoutes.FILES}/{file_id}")
 

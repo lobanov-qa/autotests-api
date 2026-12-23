@@ -20,8 +20,7 @@ class CoursesClient(APIClient):
         """
         Метод получения списка курсов.
 
-        :param query: Словарь с userId.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param query: Схема параметров с userId.
         """
         return self.get(APIRoutes.COURSES, params=query.model_dump(by_alias=True))
 
@@ -32,7 +31,6 @@ class CoursesClient(APIClient):
         Метод получения курса.
 
         :param course_id: Идентификатор курса.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.get(f"{APIRoutes.COURSES}/{course_id}")
 
@@ -42,9 +40,8 @@ class CoursesClient(APIClient):
         """
         Метод создания курса.
 
-        :param request: Словарь с title, maxScore, minScore, description, estimatedTime,
+        :param request: Схема запроса с title, maxScore, minScore, description, estimatedTime,
         previewFileId, createdByUserId.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.post(APIRoutes.COURSES, json=request.model_dump(by_alias=True))
 
@@ -55,8 +52,7 @@ class CoursesClient(APIClient):
         Метод обновления курса.
 
         :param course_id: Идентификатор курса.
-        :param request: Словарь с title, maxScore, minScore, description, estimatedTime.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        :param request: Схема запроса с title, maxScore, minScore, description, estimatedTime.
         """
         return self.patch(f"{APIRoutes.COURSES}/{course_id}", json=request.model_dump(by_alias=True))
 
@@ -67,7 +63,6 @@ class CoursesClient(APIClient):
         Метод удаления курса.
 
         :param course_id: Идентификатор курса.
-        :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.delete(f"{APIRoutes.COURSES}/{course_id}")
 

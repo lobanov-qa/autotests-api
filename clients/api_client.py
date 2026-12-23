@@ -16,7 +16,6 @@ class APIClient:
 
         :param url: URL-адрес эндпоинта.
         :param params: GET-параметры запроса (например, ?key=value).
-        :return: Объект Response с данными ответа.
         """
         return self.client.get(url, params=params)
 
@@ -35,7 +34,6 @@ class APIClient:
         :param json: Данные в формате JSON.
         :param data: Форматированные данные формы (например, application/x-www-form-urlencoded).
         :param files: Файлы для загрузки на сервер.
-        :return: Объект Response с данными ответа.
         """
         return self.client.post(url, json=json, data=data, files=files)
 
@@ -47,7 +45,6 @@ class APIClient:
 
         :param url: URL-адрес эндпоинта.
         :param json: Данные для обновления в формате JSON.
-        :return: Объект Response с данными ответа.
         """
         return self.client.patch(url, json=json)
 
@@ -57,6 +54,5 @@ class APIClient:
         Выполняет DELETE-запрос (удаление данных).
 
         :param url: URL-адрес эндпоинта.
-        :return: Объект Response с данными ответа.
         """
         return self.client.delete(url)
